@@ -1,0 +1,10 @@
+Python Basics
+
+Python is a high-level programming language used for application development,
+data analysis, automation, and artificial intelligence. Variables store values
+and do not require an explicit type declaration. Python's basic data types include
+integers, floats, strings, lists, tuples, and dictionaries.
+
+Functions are reusable blocks of code defined with the def keyword. A function
+can accept parameters and return a value with the return keyword. Python uses
+indentation to define code blocks instead of braces.

@@ -1,0 +1,10 @@
+Machine Learning
+
+Machine learning is a method for training computer systems to identify patterns
+from data. Supervised learning uses labeled examples, while unsupervised learning
+finds patterns in data without labels. A training dataset is used to fit a model,
+and a test dataset measures how well it generalizes.
+
+Common machine learning tasks include classification, regression, clustering,
+and dimensionality reduction. Classification assigns inputs to categories,
+whereas regression predicts a continuous value.

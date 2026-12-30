@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation Architecture
+
+Retrieval-Augmented Generation, or RAG, combines information retrieval with text
+generation. Documents are loaded and split into chunks before embeddings are
+created. The chunks are stored in a vector database for semantic search.
+
+A hybrid retriever can combine BM25 keyword search with vector similarity search.
+Reciprocal Rank Fusion combines the rankings from both methods. The retrieved
+context is sent with the user's question to a language model, which generates an
+answer grounded in the provided documents.
